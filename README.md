@@ -16,4 +16,10 @@
 Para guardar cada cambio que hacemos en el proyecto local:
     git add . ==> Preparar los archivos
     git commit -m "comentario" ==> Crear punto de guardado
-    git push origin main ==> Subir los cambios al repositorio en la nube de GitHub
+    git push origin main ==> Subir los cambios al repositorio en la nube de GitHub 
+
+
+
+
+
+    markdown
